@@ -1,0 +1,1 @@
+(c) Star Notify Server 
